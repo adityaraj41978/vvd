@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voice as a Vital Sign</title>
+  <link rel="stylesheet" href="stylev.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span>Track 01 • Voice Vital Sign</span>
+      <span id="statusTag">Ready</span>
+    </header>
+
+    <h1>Voice as a Vital Sign</h1>
+    <p class="subtitle">Read the passage aloud for 30 seconds to compare today's breath, pace, and pitch against your 30-day personal baseline.</p>
+
+    <div class="card">
+      <div class="prompt-label">Standardized Daily Passage</div>
+      <p class="reading-text">
+        "Every morning before sunrise, cool air moves across the quiet courtyard while birds gather near the garden wall. Taking a steady breath, I read these words clearly at my natural pace so my voice can be measured accurately today."
+      </p>
+    </div>
+
+    <div class="wave-box">
+      <div class="wave-header">
+        <span>LIVE VOICE CAPTURE</span>
+        <span id="timer">00:30</span>
+      </div>
+      <canvas id="waveform" width="500" height="110"></canvas>
+      <div class="legend">
+        <span>White = Speech • Red = Breath Pause</span>
+        <span>Target: 30s</span>
+      </div>
+    </div>
+
+    <button id="recordBtn">Start 30s Voice Check</button>
+
+    <div class="card results" id="resultsCard">
+      <div class="prompt-label">30-Day Baseline Comparison</div>
+      <div class="metrics">
+        <div class="metric-box">
+          <div class="metric-title">Breath Pauses</div>
+          <div class="metric-val" id="pauseVal">--</div>
+          <div class="metric-delta" id="pauseDelta">--</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-title">Speech Pace</div>
+          <div class="metric-val" id="paceVal">--</div>
+          <div class="metric-delta" id="paceDelta">--</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-title">Pitch Range</div>
+          <div class="metric-val" id="pitchVal">--</div>
+          <div class="metric-delta" id="pitchDelta">--</div>
+        </div>
+      </div>
+      <div class="triage" id="triageBox"></div>
+    </div>
+  </div>
+
+  <script src="appv.js"></script>
+</body>
+</html>
